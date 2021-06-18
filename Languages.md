@@ -26,7 +26,7 @@ Basque is a language spoken by Basques and others of the Basque Country, a regio
 
 **Chinese**
 
-Chinese is a language spoken by the ethnic Han Chinese majority and many minority ethnic groups in Greater China.
+Chinese is a language spoken by the ethnic Han Chinese majority and many minority ethnic groups in Greater China. It is the world's most spoken native language.
 
 **Chinook Wawa**
 
@@ -115,7 +115,7 @@ Gilbertese or taetae ni Kiribati, also Kiribati (sometimes Kiribatese), is an Au
 **Latin**
 
 Latin was the dominant language in Italy, and subsequently throughout the western Roman Empire, before eventually becoming a dead language. Latin has contributed many words to the English language, especially descriptions of theology, the sciences, medicine, and law.
-
+c
 **Maltese**
 
 Maltese is a Semitic language spoken by the Maltese people. It is the national language of Malta and the only Semitic official language of the European Union. 
@@ -123,3 +123,67 @@ Maltese is a Semitic language spoken by the Maltese people. It is the national l
 **Manx**
 
 Manx is a Celtic language spoken on the Isle of Man.
+
+**Nahuatl**
+
+Varieties of Nahuatl are spoken by about 1.7 million Nahua peoples, most of whom live mainly in Central Mexico, and a small number live in Nahuatl speaking communities in the US.
+
+**Ndom**
+
+Ndom is a language of Frederik Hendrik Island, near New Guinea. It is known to have a senary (base-6) system.
+
+**Norwegian**
+
+Norwegian is a North Germanic language spoken mainly in Norway, where it is an official language. 
+
+**Ojibwa**
+
+Ojibwa, is an indigenous language of North America. Dialects of Ojibwa are spoken in Canada and the United States.
+
+**Portuguese**
+
+Portuguese is a Romance language originating in the Iberian Peninsula of Europe. It is the sole official language of Portugal, Angola, Mozambique, Guinea-Bissau, Cape Verde, São Tomé and Príncipe, and Brazil.
+
+**Romanian**
+
+Romanian is a Balkan Romance language spoken by approximately 24–26 million people as a native language, primarily in Romania and Moldova.
+
+**Russian**
+
+Russian is a language native to the Russians in Eastern Europe, and is an official language in Russia, Belarus, Kazakhstan, and Kyrgyzstan.
+
+**Spanish**
+
+Spanish is a Romance language that originated in the Iberian Peninsula of Europe. It is a global language with nearly 500 million native speakers, mainly in Spain and the Americas. It is the world's second-most spoken native language.
+
+**Swahili**
+
+Swahili is the common language of the African Great Lakes region and other parts of East and Southern Africa, including Tanzania, Uganda, Rwanda, Burundi, Kenya, some parts of Malawi, Somalia, Zambia, Mozambique, and the Democratic Republic of the Congo.
+
+**Swedish**
+
+Swedish is a North Germanic language spoken natively by at least 10 million people, predominantly in Sweden (as the sole official language) and in parts of Finland, where it has equal legal standing with Finnish.
+
+**Tagalog**
+
+Tagalog is spoken as a first language by the ethnic Tagalog people, who make up a quarter of the population of the Philippines. Its standardized form, Filipino, is the national language of the Philippines, and is one of two official languages alongside English.
+
+**Thai**
+
+Thai is a language of the Kra–Dai language family spoken by Central Thai people and vast majority of Thai Chinese. It is the national language of Thailand.
+
+**Vietnamese**
+
+Vietnamese is an Austroasiatic language that originated in Vietnam, where it is the national and official language. 
+
+**Wolof**
+
+Wolof is a language of Senegal, Gambia, and Mauritania, and the native language of the Wolof people. 
+
+**Yoruba**
+
+Yoruba is a language spoken in West Africa, most prominently Southwestern Nigeria. The number of Yoruba speakers is estimated at between 45 and 55 million. It is primarily spoken in a dialectal area spanning Nigeria, Benin and Togo.
+
+**Zulu**
+
+Zulu is the most widely spoken home language in South Africa (24% of the population). It is the language of the Zulu people, a majority of whom are located in South Africa, Lesotho, Zimbabwe, and Eswatini.
