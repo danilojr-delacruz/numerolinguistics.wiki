@@ -52,7 +52,7 @@ Dutch is a West Germanic language spoken by most of the population of the Nether
 
 English is a West Germanic language first spoken in early medieval England, which has become the leading language of international discourse in the 21st century.
 
-**Espernato**
+**Esperanto**
 
 Esperanto is the world's most widely spoken constructed international [auxiliary language](https://en.wikipedia.org/wiki/International_auxiliary_language). It is the only such language with a population of native speakers, of which there are perhaps several thousand.
 
