@@ -115,7 +115,7 @@ Gilbertese or taetae ni Kiribati, also Kiribati (sometimes Kiribatese), is an Au
 **Latin**
 
 Latin was the dominant language in Italy, and subsequently throughout the western Roman Empire, before eventually becoming a dead language. Latin has contributed many words to the English language, especially descriptions of theology, the sciences, medicine, and law.
-c
+
 **Maltese**
 
 Maltese is a Semitic language spoken by the Maltese people. It is the national language of Malta and the only Semitic official language of the European Union. 
