@@ -2,7 +2,7 @@
 |---:|:--------------|------------------:|-------------------:|:---------------------------------|:---------------------------------------------------|
 |  0 | ainu          |                 7 |                  1 | arwanpe                          | arwanpe                                            |
 |  1 | alamblak      |                28 |                  1 | yima yohtti tir yohtti hosfirpat | tir hosfirpati hosf                                |
-|  2 | arabic        |                 0 |                  2 | Null                             | khamsata 'ashar &#8594 thalathata 'ashar               |
+|  2 | arabic        |                 0 |                  2 | Null                             | khamsata 'ashar --> thalathata 'ashar               |
 |  3 | assyrian      |                 7 |                  1 | shaawaa                          | ishtaa                                             |
 |  4 | aymara        |                11 |                  2 | tunka-mayani                     | phisca -> suxta                                    |
 |  5 | basque        |                 9 |                  2 | bederatzi                        | lau -> hiru                                        |
