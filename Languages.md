@@ -187,3 +187,6 @@ Yoruba is a language spoken in West Africa, most prominently Southwestern Nigeri
 **Zulu**
 
 Zulu is the most widely spoken home language in South Africa (24% of the population). It is the language of the Zulu people, a majority of whom are located in South Africa, Lesotho, Zimbabwe, and Eswatini.
+
+
+Source: Wikipedia.
