@@ -1,4 +1,4 @@
-|    | language      |   max_fixed_point | fixed_point                      |   max_cycle_length | cycle                                             |
+|    | language      |   max_fixed_point | fixed_point                      |   max_cycle_length | longest_cycle                                             |
 |---:|:--------------|------------------:|:---------------------------------|-------------------:|:--------------------------------------------------|
 |  0 | ainu          |                 7 | arwanpe                          |                  1 | arwanpe                                           |
 |  1 | alamblak      |                28 | yima yohtti tir yohtti hosfirpat |                  1 | tir hosfirpati hosf                               |
